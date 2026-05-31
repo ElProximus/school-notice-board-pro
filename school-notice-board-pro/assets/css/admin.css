@@ -1,0 +1,28 @@
+.snbp-admin{max-width:1200px}
+.snbp-admin .snbp-head{display:flex;align-items:center;gap:12px;margin:14px 0 4px}
+.snbp-admin .snbp-head h1{margin:0;font-size:23px;line-height:1.2}
+.snbp-admin .snbp-ver{background:#1d4ed8;color:#fff;font-size:12px;font-weight:600;padding:2px 10px;border-radius:999px}
+.snbp-admin .snbp-sub{color:#646970;margin:0 0 14px;font-size:13.5px}
+.snbp-tabs{margin-bottom:18px}
+.snbp-cols{display:flex;gap:24px;align-items:flex-start}
+.snbp-fields{flex:1 1 auto;min-width:0}
+.snbp-preview-col{flex:0 0 380px;position:sticky;top:46px}
+.snbp-card{background:#fff;border:1px solid #e2e4e7;border-radius:12px;padding:4px 22px;margin:0 0 18px;box-shadow:0 1px 2px rgba(0,0,0,.03)}
+.snbp-card h2{font-size:12.5px;text-transform:uppercase;letter-spacing:0;color:#646970;padding:16px 0 2px;margin:0;border:none}
+.snbp-row{display:flex;gap:18px;padding:15px 0;border-top:1px solid #f0f0f1;align-items:flex-start}
+.snbp-card .snbp-row:first-of-type{border-top:none}
+.snbp-row-label{flex:0 0 230px;font-weight:600;font-size:13.5px;padding-top:6px}
+.snbp-row-label .snbp-desc{display:block;font-weight:400;color:#787c82;font-size:12.5px;margin-top:3px}
+.snbp-row-control{flex:1 1 auto}
+.snbp-row-control .regular-text{max-width:340px}
+.snbp-switch{position:relative;display:inline-block;width:46px;height:26px;margin-top:3px}
+.snbp-switch input{opacity:0;width:0;height:0}
+.snbp-slider{position:absolute;inset:0;background:#c3c4c7;border-radius:999px;transition:.2s;cursor:pointer}
+.snbp-slider:before{content:"";position:absolute;height:20px;width:20px;left:3px;top:3px;background:#fff;border-radius:50%;transition:.2s;box-shadow:0 1px 2px rgba(0,0,0,.25)}
+.snbp-switch input:checked+.snbp-slider{background:#1d4ed8}
+.snbp-switch input:checked+.snbp-slider:before{transform:translateX(20px)}
+.snbp-preview-card{background:linear-gradient(180deg,#f6f8fb,#edf1f7);border:1px solid #e2e4e7;border-radius:12px;padding:18px}
+.snbp-preview-card .snbp-plabel{font-size:12px;text-transform:uppercase;letter-spacing:0;color:#5b6470;font-weight:700;margin:0 0 14px;display:flex;align-items:center;gap:8px}
+.snbp-preview-card .snbp-dot{width:9px;height:9px;border-radius:50%;background:#16a34a;box-shadow:0 0 0 3px rgba(22,163,74,.2)}
+#snbp-preview{background:transparent}
+@media(max-width:1100px){.snbp-cols{flex-direction:column}.snbp-preview-col{position:static;flex-basis:auto;width:100%;max-width:480px}}

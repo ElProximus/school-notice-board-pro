@@ -1,0 +1,9 @@
+# Build artifacts
+*.zip
+
+# OS / editor cruft
+.DS_Store
+*.Zone.Identifier
+Thumbs.db
+.idea/
+.vscode/
