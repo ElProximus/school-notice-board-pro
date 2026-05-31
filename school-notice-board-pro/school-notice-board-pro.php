@@ -2,7 +2,7 @@
 /*
 Plugin Name: School Notice Board Pro
 Description: School notice board with PDF notices. [latest_notice], [all_notices] and [notice_subscribe] shortcodes, a media-library PDF picker, dynamic layouts, search, sorting, color palettes, animated badges, opt-in email alerts, responsive mobile views, and a full settings panel with a live preview.
-Version: 3.2
+Version: 3.3
 Text Domain: snbp
 Requires at least: 5.0
 Requires PHP: 7.0
@@ -27,7 +27,7 @@ if (class_exists('SNBP')) {
     return;
 }
 
-define('SNBP_VERSION', '3.2');
+define('SNBP_VERSION', '3.3');
 define('SNBP_FILE', __FILE__);
 define('SNBP_DIR', plugin_dir_path(__FILE__));
 define('SNBP_URL', plugin_dir_url(__FILE__));
