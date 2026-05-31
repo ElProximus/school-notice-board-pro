@@ -301,9 +301,6 @@
 .snbp-display-timeline .snbp-subject{grid-column:1;grid-row:1;font-size:16px}
 .snbp-display-timeline .snbp-date{grid-column:1;grid-row:2;width:auto;white-space:normal}
 .snbp-display-timeline .snbp-link{grid-column:2;grid-row:1 / span 2;width:auto;text-align:right}
-.snbp-filter{margin:0 0 14px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.snbp-filter-label{font-size:13px;color:var(--snbp-muted);font-weight:600}
-.snbp-filter select{padding:8px 12px;border:1px solid var(--snbp-border);border-radius:8px;background:var(--snbp-bg);color:var(--snbp-text);font-size:14px}
 .snbp-subscribe{--snbp-accent:#1d4ed8;max-width:520px;background:linear-gradient(135deg,color-mix(in srgb,var(--snbp-accent) 8%,#fff),#fff);border:1px solid color-mix(in srgb,var(--snbp-accent) 18%,#d9dde3);border-radius:14px;padding:14px;box-shadow:0 12px 28px rgba(15,23,42,.06)}
 .snbp-subscribe form{display:flex;gap:8px}
 .snbp-subscribe input[type=email]{flex:1;padding:10px 12px;border:1px solid #d9dde3;border-radius:8px;font-size:15px}

@@ -289,25 +289,6 @@ trait SNBP_Rendering {
         }
     }
 
-    private function filter_bar($s, $opts) {
-        if (empty($opts['filter'])) return '';
-        $terms = get_terms(['taxonomy' => 'notice_cat', 'hide_empty' => true]);
-        if (empty($terms) || is_wp_error($terms)) return '';
-        $current = $opts['filter_current'];
-        ob_start(); ?>
-        <form class="snbp-filter" method="get">
-            <label class="snbp-filter-label" for="snbp-cat"><?php echo esc_html($s['filter_label']); ?></label>
-            <select id="snbp-cat" name="snbp_cat" onchange="this.form.submit()">
-                <option value=""><?php echo esc_html($s['filter_all_label']); ?></option>
-                <?php foreach ($terms as $term) : ?>
-                    <option value="<?php echo esc_attr($term->slug); ?>"<?php selected($current, $term->slug); ?>><?php echo esc_html($term->name); ?></option>
-                <?php endforeach; ?>
-            </select>
-        </form>
-        <?php
-        return ob_get_clean();
-    }
-
     private function render_table($q, $opts = []) {
         $s    = $this->get_settings();
         $opts = array_merge([
@@ -390,13 +371,17 @@ trait SNBP_Rendering {
 
             <?php
             if (!empty($opts['paginate']) && $q->max_num_pages > 1) :
-                $big   = 999999999;
+                $big       = 999999999;
+                $page_args = [];
+                if ($opts['filter_current'] !== '') $page_args['snbp_cat']    = $opts['filter_current'];
+                if (!empty($opts['search']))        $page_args['snbp_search'] = $opts['search'];
+                if (!empty($opts['sort']))          $page_args['snbp_sort']   = $opts['sort'];
                 $links = paginate_links([
                     'base'      => str_replace($big, '%#%', esc_url(get_pagenum_link($big))),
                     'format'    => '?paged=%#%',
                     'current'   => max(1, (int) $q->query_vars['paged']),
                     'total'     => (int) $q->max_num_pages,
-                    'add_args'  => $opts['filter_current'] !== '' ? ['snbp_cat' => $opts['filter_current']] : [],
+                    'add_args'  => $page_args,
                     'prev_text' => '&lsaquo; ' . esc_html__('Prev', 'snbp'),
                     'next_text' => esc_html__('Next', 'snbp') . ' &rsaquo;',
                     'type'      => 'plain',
